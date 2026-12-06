@@ -1,0 +1,14 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Extracted dataset (keep the ZIP file)
+data/dataset/
+
+# System files
+.DS_Store
+Thumbs.db
